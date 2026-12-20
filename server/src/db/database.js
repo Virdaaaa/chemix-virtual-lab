@@ -1,8 +1,11 @@
 const { DatabaseSync } = require('node:sqlite');
 const fs = require('node:fs');
+const os = require('node:os');
 const path = require('node:path');
 
-const configuredPath = process.env.DB_PATH || './data/chemix.sqlite';
+const configuredPath =
+  process.env.DB_PATH ||
+  (process.env.VERCEL ? path.join(os.tmpdir(), 'chemix.sqlite') : './data/chemix.sqlite');
 const dbPath = path.isAbsolute(configuredPath)
   ? configuredPath
   : path.resolve(__dirname, '..', '..', configuredPath);

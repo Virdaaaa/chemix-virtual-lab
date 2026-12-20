@@ -68,11 +68,15 @@ app.use((err, _req, res, _next) => {
   });
 });
 
-app.listen(PORT, () => {
-  console.log(`CHEMIX Backend berjalan di http://localhost:${PORT}`);
-  console.log(
-    seedStatus.seeded
-      ? `SQLite terhubung & di-seed dengan ${seedStatus.total} soal kuis.`
-      : `SQLite terhubung (${seedStatus.total} soal kuis tersedia).`
-  );
-});
+if (require.main === module) {
+  app.listen(PORT, () => {
+    console.log(`CHEMIX Backend berjalan di http://localhost:${PORT}`);
+    console.log(
+      seedStatus.seeded
+        ? `SQLite terhubung & di-seed dengan ${seedStatus.total} soal kuis.`
+        : `SQLite terhubung (${seedStatus.total} soal kuis tersedia).`
+    );
+  });
+}
+
+module.exports = app;
