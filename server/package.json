@@ -1,0 +1,20 @@
+{
+  "name": "chemix-server",
+  "version": "1.0.0",
+  "description": "Backend REST API + SQLite untuk CHEMIX Virtual Chemistry Laboratory",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node --no-warnings src/index.js",
+    "dev": "node --no-warnings --watch src/index.js",
+    "seed": "node --no-warnings src/db/seed.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

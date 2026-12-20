@@ -1,0 +1,18 @@
+{
+  "name": "chemix-virtual-lab",
+  "version": "1.0.0",
+  "description": "CHEMIX - Laboratorium Kimia Virtual (Mix, Explore & Discover!)",
+  "private": true,
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "install:all": "node scripts/install.js",
+    "dev": "node scripts/dev.js",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start"
+  }
+}

@@ -1,0 +1,49 @@
+:root {
+  /* Palet Cute Pastel Laboratory */
+  --baby-blue: #a9c9f5;
+  --baby-blue-light: #e7f1fd;
+  --baby-blue-dark: #2f5fa1;
+
+  --lavender: #d9c9f5;
+  --lavender-light: #f2ecfd;
+  --lavender-dark: #5f459e;
+
+  --mint: #bde8d5;
+  --mint-light: #eaf8f1;
+  --mint-dark: #1f6e52;
+
+  --cotton-pink: #ffc9d4;
+  --cotton-pink-light: #ffedf1;
+  --cotton-pink-dark: #b03a57;
+
+  --butter-cream: #fff0c9;
+  --butter-cream-light: #fff9e8;
+  --butter-cream-dark: #8e5f08;
+
+  --cream-white: #fffdfb;
+  --surface: #ffffff;
+  --text-dark: #354052;
+  --text-muted: #606e82;
+  --border-soft: #e6ecf5;
+
+  /* Tipografi */
+  --font-heading: 'Poppins', system-ui, -apple-system, sans-serif;
+  --font-body: 'Nunito Sans', system-ui, -apple-system, sans-serif;
+
+  /* Radius & Bayangan Lembut */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-xl: 34px;
+  --radius-pill: 999px;
+
+  --shadow-xs: 0 3px 10px rgba(53, 64, 82, 0.05);
+  --shadow-sm: 0 8px 20px rgba(53, 64, 82, 0.07);
+  --shadow-md: 0 14px 32px rgba(53, 64, 82, 0.1);
+  --shadow-lg: 0 22px 48px rgba(53, 64, 82, 0.13);
+
+  --transition-bounce: 260ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  --transition-smooth: 220ms ease;
+
+  --max-width: 1180px;
+}
