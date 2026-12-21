@@ -16,9 +16,9 @@ export default function LandingPage({ onNavigate }) {
             <span className="highlight-pink">IX</span>!
           </h1>
           <p className="hero-subtitle">
-            <strong>Mix, Explore &amp; Discover!</strong> Lakukan eksperimen pencampuran zat, uji
-            larutan sehari-hari memakai <strong>kertas lakmus merah &amp; biru</strong>, dan taklukkan
-            kuis kimia seru bersama <strong>CHEMI</strong> — langsung dari browser, aman tanpa bahan berbahaya.
+            <strong>Mix, Explore &amp; Discover!</strong> Amati <strong>perubahan fisika &amp; kimia</strong>{' '}
+            di sekitar kita, uji larutan sehari-hari memakai <strong>kertas lakmus merah &amp; biru</strong>,
+            dan taklukkan kuis kimia seru bersama <strong>CHEMI</strong> — langsung dari browser, aman tanpa bahan berbahaya.
           </p>
 
           <div className="hero-actions">
@@ -56,13 +56,13 @@ export default function LandingPage({ onNavigate }) {
             <ChemiMascot mood="excited" size={178} />
           </div>
           <div className="chemi-speech" style={{ textAlign: 'left', marginBottom: 14 }}>
-            <strong>CHEMI:</strong> “Halo, ilmuwan muda! Siap mencampur bahan, menguji asam-basa
-            dengan kertas lakmus, dan meraih skor tertinggi?”
+            <strong>CHEMI:</strong> “Halo, ilmuwan muda! Siap menyelidiki perubahan fisika &amp; kimia,
+            menguji asam-basa dengan kertas lakmus, dan meraih skor tertinggi?”
           </div>
           <div className="hero-stats-strip">
             <div className="hero-stat-pill">
-              <span>10</span>
-              Kombinasi Campur
+              <span>13</span>
+              Peristiwa Fisika &amp; Kimia
             </div>
             <div className="hero-stat-pill">
               <span>9</span>
@@ -89,18 +89,18 @@ export default function LandingPage({ onNavigate }) {
             <div className="icon-circle" style={{ background: '#ffffff' }}>
               <FlaskConical size={28} color="#2f5fa1" />
             </div>
-            <h3>Lab Pencampuran</h3>
+            <h3>Perubahan Fisika &amp; Kimia</h3>
             <p style={{ color: 'var(--text-muted)', flex: 1 }}>
-              Tuang dua bahan ke dalam gelas kimia, lalu <strong>Tahan untuk Mencampur</strong> atau goyang!
-              Coba Cuka + Baking Soda, Garam + Air, dan Air + Minyak.
+              Praktikkan langsung <strong>13 peristiwa sehari-hari</strong> — kupas apel, nyalakan lilin,
+              masak nasi rice cooker, gergaji kayu, hingga besi berkarat dan fermentasi!
             </p>
             <button
               type="button"
               className="btn btn-primary btn-sm"
               style={{ alignSelf: 'flex-start' }}
-              onClick={() => onNavigate('mixing-lab')}
+              onClick={() => onNavigate('changes-lab')}
             >
-              Buka Lab <ArrowRight size={16} />
+              Mulai Simulasi <ArrowRight size={16} />
             </button>
           </article>
 
@@ -158,7 +158,7 @@ export default function LandingPage({ onNavigate }) {
             </div>
             <h4>Pilih Laboratorium</h4>
             <p style={{ color: 'var(--text-muted)', fontSize: '0.92rem', marginTop: 6 }}>
-              Tentukan ingin mencampur zat, menguji kertas lakmus, atau ikut tantangan kuis.
+              Tentukan ingin menjelajahi perubahan fisika-kimia, uji kertas lakmus, atau ikut kuis.
             </p>
           </div>
           <div className="step-card">
@@ -167,7 +167,7 @@ export default function LandingPage({ onNavigate }) {
             </div>
             <h4>Lakukan Aksi</h4>
             <p style={{ color: 'var(--text-muted)', fontSize: '0.92rem', marginTop: 6 }}>
-              Seret atau klik bahan, tahan tombol untuk mengaduk, dan celupkan kertas lakmus.
+              Geser simulasi perubahan zat, tebak klasifikasinya, dan celupkan kertas lakmus.
             </p>
           </div>
           <div className="step-card">
@@ -176,7 +176,7 @@ export default function LandingPage({ onNavigate }) {
             </div>
             <h4>Amati Perubahan</h4>
             <p style={{ color: 'var(--text-muted)', fontSize: '0.92rem', marginTop: 6 }}>
-              Lihat gelembung gas CO₂, lapisan minyak-air, atau perubahan warna lakmus secara langsung.
+              Lihat es mencair, besi berkarat, apel kecokelatan, atau perubahan warna lakmus secara langsung.
             </p>
           </div>
           <div className="step-card">

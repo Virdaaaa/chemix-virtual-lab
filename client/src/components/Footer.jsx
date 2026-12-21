@@ -1,5 +1,6 @@
 import React from 'react';
 import Logo from './Logo';
+import { FEATURES } from '../config/features';
 
 export default function Footer({ onNavigate }) {
   return (
@@ -17,7 +18,10 @@ export default function Footer({ onNavigate }) {
         </div>
 
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 14, fontWeight: 700, fontSize: '0.88rem' }}>
-          <button type="button" onClick={() => onNavigate('mixing-lab')}>Lab Pencampuran</button>
+          {FEATURES.SHOW_MIXING_LAB && (
+            <button type="button" onClick={() => onNavigate('mixing-lab')}>Lab Pencampuran</button>
+          )}
+          <button type="button" onClick={() => onNavigate('changes-lab')}>Perubahan Fisika &amp; Kimia</button>
           <button type="button" onClick={() => onNavigate('acid-base-lab')}>Detektor Asam &amp; Basa</button>
           <button type="button" onClick={() => onNavigate('quiz')}>Tantangan Kimia</button>
         </div>

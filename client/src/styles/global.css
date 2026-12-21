@@ -947,6 +947,169 @@ img, svg {
   to { opacity: 1; }
 }
 
+/* ================= PERUBAHAN FISIKA & KIMIA ================= */
+.change-list {
+  display: grid;
+  gap: 8px;
+  max-height: 520px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.change-item-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--cream-white);
+  border: 2px solid var(--border-soft);
+  transition: transform var(--transition-bounce), border-color var(--transition-smooth), background var(--transition-smooth);
+  touch-action: manipulation;
+}
+
+.change-item-btn:hover {
+  transform: translateX(3px);
+  border-color: var(--baby-blue);
+}
+
+.change-item-btn.selected {
+  border-color: var(--baby-blue-dark);
+  background: var(--baby-blue-light);
+}
+
+.change-item-btn.answered {
+  background: var(--mint-light);
+  border-color: #9ed9bf;
+}
+
+.change-item-btn.answered.selected {
+  border-color: var(--mint-dark);
+}
+
+.change-item-emoji {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1.5px solid var(--border-soft);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.process-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 10px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, var(--baby-blue) 0%, var(--lavender) 50%, var(--cotton-pink) 100%);
+  outline: none;
+  cursor: pointer;
+}
+
+.process-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 3px solid var(--baby-blue-dark);
+  box-shadow: var(--shadow-xs);
+  cursor: grab;
+}
+
+.process-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 3px solid var(--baby-blue-dark);
+  box-shadow: var(--shadow-xs);
+  cursor: grab;
+}
+
+.classify-choice-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 18px;
+  border-radius: var(--radius-md);
+  border: 2.5px solid var(--border-soft);
+  background: var(--surface);
+  font-family: var(--font-heading);
+  color: var(--text-dark);
+  transition: transform var(--transition-bounce), border-color var(--transition-smooth), background var(--transition-smooth);
+  text-align: left;
+  touch-action: manipulation;
+}
+
+.classify-choice-btn.fisika:hover:not(:disabled) {
+  border-color: var(--baby-blue-dark);
+  background: var(--baby-blue-light);
+  transform: translateY(-3px);
+}
+
+.classify-choice-btn.kimia:hover:not(:disabled) {
+  border-color: var(--cotton-pink-dark);
+  background: var(--cotton-pink-light);
+  transform: translateY(-3px);
+}
+
+.classify-choice-btn.correct {
+  border-color: #3da87e;
+  background: var(--mint-light);
+  color: var(--mint-dark);
+}
+
+.classify-choice-btn.wrong {
+  border-color: #d95d74;
+  background: var(--cotton-pink-light);
+  color: var(--cotton-pink-dark);
+}
+
+.clues-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.clue-pill {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1.5px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.clue-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.clue-value {
+  font-size: 0.88rem;
+  color: var(--text-dark);
+}
+
+@media (max-width: 720px) {
+  .clues-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .change-list {
+    max-height: 280px;
+  }
+}
+
 /* ================= ANIMATIONS ================= */
 @keyframes floatGentle {
   0%, 100% { transform: translateY(0); }

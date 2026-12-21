@@ -1,11 +1,13 @@
 import React, { useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import Logo from './Logo';
+import { FEATURES } from '../config/features';
 
 const NAV_ITEMS = [
   { id: 'landing', label: 'Beranda' },
   { id: 'lab-selection', label: 'Pilih Lab' },
-  { id: 'mixing-lab', label: 'Lab Campur' },
+  ...(FEATURES.SHOW_MIXING_LAB ? [{ id: 'mixing-lab', label: 'Lab Campur' }] : []),
+  { id: 'changes-lab', label: 'Fisika & Kimia' },
   { id: 'acid-base-lab', label: 'Uji Lakmus' },
   { id: 'quiz', label: 'Kuis Kimia' },
 ];

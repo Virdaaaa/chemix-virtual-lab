@@ -6,7 +6,7 @@ import { api } from '../services/api';
 const CATEGORIES = [
   { id: 'semua', label: 'Semua Topik (20 Soal)' },
   { id: 'asam_basa', label: 'Asam & Basa — Lakmus (10 Soal)' },
-  { id: 'pencampuran', label: 'Pencampuran Zat (10 Soal)' },
+  { id: 'fisika_kimia', label: 'Perubahan Fisika & Kimia (10 Soal)' },
 ];
 
 export default function QuizPage({ onNavigate, onShowResult, onToast }) {
@@ -229,7 +229,7 @@ export default function QuizPage({ onNavigate, onShowResult, onToast }) {
       <section className="card" style={{ padding: '26px 24px' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8, marginBottom: 14, flexWrap: 'wrap' }}>
           <span className={`badge ${currentQ.category === 'asam_basa' ? 'badge-lavender' : 'badge-blue'}`}>
-            {currentQ.category === 'asam_basa' ? 'Asam & Basa (Lakmus)' : 'Pencampuran Zat'}
+            {currentQ.category === 'asam_basa' ? 'Asam & Basa (Lakmus)' : 'Perubahan Fisika & Kimia'}
           </span>
           <span className="badge badge-cream" style={{ textTransform: 'capitalize' }}>
             Tingkat: {currentQ.difficulty}

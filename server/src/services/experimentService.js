@@ -9,7 +9,7 @@ function logExperiment({ labType, experimentKey, title, resultSummary }) {
     throw err;
   }
 
-  const allowedTypes = ['mixing', 'litmus'];
+  const allowedTypes = ['mixing', 'litmus', 'changes'];
   if (!allowedTypes.includes(labType)) {
     const err = new Error('Jenis laboratorium tidak valid.');
     err.status = 400;

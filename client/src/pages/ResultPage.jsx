@@ -49,7 +49,7 @@ export default function ResultPage({ resultData, onNavigate }) {
           </p>
           <p style={{ maxWidth: 620, margin: '8px auto 0', color: 'var(--text-muted)' }}>
             {isGreat
-              ? 'Pemahamanmu tentang pencampuran zat dan uji asam-basa dengan kertas lakmus sangat mantap!'
+              ? 'Pemahamanmu tentang perubahan fisika-kimia dan uji asam-basa dengan kertas lakmus sangat mantap!'
               : isMid
                 ? 'Kamu sudah memahami sebagian besar konsep kimia. Baca ulang ulasan di bawah untuk makin jago!'
                 : 'Jangan khawatir, belajar sains dimulai dari mencoba! Ulas penjelasan CHEMI dan coba ulang eksperimennya.'}
@@ -152,6 +152,99 @@ export default function ResultPage({ resultData, onNavigate }) {
             </div>
           </section>
         </div>
+      </div>
+    );
+  }
+
+  // ============== HASIL PERUBAHAN FISIKA & KIMIA ==============
+  if (resultData.type === 'changes') {
+    const { items = [], totalAvailable = 13 } = resultData.payload;
+    const correctCount = items.filter((item) => item.correct).length;
+    const fisikaCount = items.filter((item) => item.type === 'fisika').length;
+    const kimiaCount = items.filter((item) => item.type === 'kimia').length;
+    const pct = items.length > 0 ? Math.round((correctCount / items.length) * 100) : 0;
+
+    return (
+      <div className="fade-in" style={{ display: 'grid', gap: 22 }}>
+        <section className="result-hero">
+          <span className="badge badge-blue">
+            <Sparkles size={14} /> Laporan Perubahan Fisika &amp; Kimia
+          </span>
+          <div style={{ display: 'flex', justifyContent: 'center', marginTop: 10 }}>
+            <ChemiMascot mood={pct >= 80 ? 'proud' : pct >= 55 ? 'happy' : 'thinking'} size={130} />
+          </div>
+          <h1 style={{ marginTop: 8 }}>Ringkasan Klasifikasi Perubahan Zat</h1>
+          <div className="score-circle">
+            <span className="score-value">{pct}%</span>
+            <span style={{ fontSize: '0.76rem', fontWeight: 800, color: 'var(--text-muted)' }}>AKURASI</span>
+          </div>
+          <p style={{ maxWidth: 640, margin: '0 auto 14px', color: 'var(--text-muted)', fontWeight: 700 }}>
+            Kamu menyelesaikan <strong>{items.length}</strong> dari <strong>{totalAvailable}</strong> peristiwa
+            dengan <strong>{correctCount}</strong> tebakan tepat!
+          </p>
+          <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: 10 }}>
+            <span className="badge badge-blue">Fisika: {fisikaCount}</span>
+            <span className="badge badge-pink">Kimia: {kimiaCount}</span>
+          </div>
+          <div className="lab-controls" style={{ marginTop: 22 }}>
+            <button type="button" className="btn btn-primary" onClick={() => onNavigate('changes-lab')}>
+              <RotateCcw size={17} /> Ulangi Simulasi
+            </button>
+            <button type="button" className="btn btn-lavender" onClick={() => onNavigate('acid-base-lab')}>
+              Lanjut ke Uji Lakmus
+            </button>
+            <button type="button" className="btn btn-soft" onClick={() => onNavigate('lab-selection')}>
+              <ArrowLeft size={17} /> Pilih Lab
+            </button>
+          </div>
+        </section>
+
+        <section className="card">
+          <h2 style={{ marginBottom: 14 }}>Rincian &amp; Penjelasan Setiap Peristiwa</h2>
+          <div className="review-list">
+            {items.map((item, idx) => (
+              <div key={item.id || idx} className={`review-item ${item.correct ? 'ok' : 'err'}`}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', gap: 10, alignItems: 'flex-start', flexWrap: 'wrap', marginBottom: 6 }}>
+                  <strong>
+                    {item.emoji} {idx + 1}. {item.title}
+                  </strong>
+                  <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                    <span className={`badge ${item.type === 'fisika' ? 'badge-blue' : 'badge-pink'}`}>
+                      {item.label}
+                    </span>
+                    <span className={`badge ${item.correct ? 'badge-mint' : 'badge-cream'}`}>
+                      {item.correct ? 'Tepat' : 'Coba Lagi'}
+                    </span>
+                  </div>
+                </div>
+                <div style={{ fontSize: '0.84rem', color: 'var(--text-muted)', marginBottom: 6 }}>
+                  Proses: <strong>{item.processLine}</strong>
+                </div>
+                <div style={{ fontSize: '0.88rem', background: 'var(--butter-cream-light)', padding: '8px 12px', borderRadius: 10 }}>
+                  {item.explanation}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="card">
+          <h3 style={{ marginBottom: 10 }}>Kesimpulan Cepat: Fisika vs Kimia</h3>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: 12 }}>
+            <div style={{ padding: 14, borderRadius: 14, background: 'var(--baby-blue-light)' }}>
+              <strong style={{ color: 'var(--baby-blue-dark)' }}>Perubahan Fisika</strong>
+              <p style={{ fontSize: '0.9rem', marginTop: 4 }}>
+                <strong>Tidak menghasilkan zat baru</strong> — hanya berubah wujud, bentuk, ukuran, atau larut sementara.
+              </p>
+            </div>
+            <div style={{ padding: 14, borderRadius: 14, background: 'var(--cotton-pink-light)' }}>
+              <strong style={{ color: 'var(--cotton-pink-dark)' }}>Perubahan Kimia</strong>
+              <p style={{ fontSize: '0.9rem', marginTop: 4 }}>
+                <strong>Menghasilkan zat baru</strong> dengan sifat berbeda (umumnya berubah warna, bau, suhu, atau timbul gas) dan sulit dikembalikan semula.
+              </p>
+            </div>
+          </div>
+        </section>
       </div>
     );
   }

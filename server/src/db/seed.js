@@ -133,135 +133,135 @@ const SEED_QUESTIONS = [
     ],
   },
 
-  // ==================== 10 SOAL PENCAMPURAN ZAT ====================
+  // ==================== 10 SOAL PERUBAHAN FISIKA & KIMIA ====================
   {
-    category: 'pencampuran',
+    category: 'fisika_kimia',
     difficulty: 'mudah',
-    question_text: 'Gas apa yang terbentuk dan menyebabkan gelembung busa saat cuka dicampur dengan baking soda?',
-    explanation: 'Reaksi antara asam asetat (cuka) dan natrium bikarbonat (baking soda) menghasilkan gas karbon dioksida (CO₂), air, dan natrium asetat. Gelembung busa tersebut adalah gas CO₂.',
-    correct_option_key: 'C',
-    options: [
-      { key: 'A', text: 'Gas oksigen (O₂)' },
-      { key: 'B', text: 'Gas nitrogen (N₂)' },
-      { key: 'C', text: 'Gas karbon dioksida (CO₂)' },
-      { key: 'D', text: 'Gas helium (He)' },
-    ],
-  },
-  {
-    category: 'pencampuran',
-    difficulty: 'mudah',
-    question_text: 'Saat garam dapur dicampurkan dan diaduk ke dalam air, garam terlihat menghilang. Perubahan ini disebut...',
-    explanation: 'Garam dapur larut merata di dalam air membentuk campuran homogen (larutan). Ini adalah perubahan fisika karena tidak membentuk zat baru dan garam dapat diperoleh kembali melalui penguapan.',
+    question_text: 'Es batu yang mencair di ruangan terbuka atau air yang membeku di freezer termasuk perubahan fisika karena...',
+    explanation: 'Pada es mencair dan air membeku hanya terjadi perubahan wujud (padat ↔ cair). Tidak ada zat baru yang terbentuk karena rumus kimianya tetap H₂O.',
     correct_option_key: 'A',
     options: [
-      { key: 'A', text: 'Pelarutan (membentuk campuran homogen)' },
-      { key: 'B', text: 'Pembakaran (menghasilkan abu dan api)' },
-      { key: 'C', text: 'Pengendapan (membentuk lapisan minyak)' },
-      { key: 'D', text: 'Netralisasi asam dan basa' },
+      { key: 'A', text: 'Hanya berubah wujud dan tidak membentuk zat baru' },
+      { key: 'B', text: 'Menghasilkan gas karbon dioksida' },
+      { key: 'C', text: 'Tidak dapat kembali ke wujud semula' },
+      { key: 'D', text: 'Menghasilkan abu dan arang hitam' },
     ],
   },
   {
-    category: 'pencampuran',
-    difficulty: 'sedang',
-    question_text: 'Mengapa minyak selalu berada di lapisan atas ketika dicampurkan dengan air?',
-    explanation: 'Minyak tidak larut dalam air karena perbedaan kepolaran (air polar, minyak nonpolar). Minyak mengapung di atas karena massa jenis minyak lebih kecil daripada air.',
-    correct_option_key: 'D',
+    category: 'fisika_kimia',
+    difficulty: 'mudah',
+    question_text: 'Kapur barus di dalam lemari pakaian lama-kelamaan mengecil dan habis tanpa mencair terlebih dahulu. Peristiwa ini disebut...',
+    explanation: 'Perubahan wujud langsung dari padat menjadi gas disebut menyublim. Karena tidak menghasilkan zat baru, menyublim termasuk perubahan fisika.',
+    correct_option_key: 'C',
     options: [
-      { key: 'A', text: 'Karena minyak memiliki rasa yang berbeda' },
-      { key: 'B', text: 'Karena minyak bereaksi menghasilkan gas' },
-      { key: 'C', text: 'Karena massa jenis minyak lebih besar daripada air' },
-      { key: 'D', text: 'Karena tidak bercampur dan massa jenis minyak lebih kecil daripada air' },
+      { key: 'A', text: 'Pembakaran (perubahan kimia)' },
+      { key: 'B', text: 'Fermentasi (perubahan kimia)' },
+      { key: 'C', text: 'Menyublim (perubahan fisika)' },
+      { key: 'D', text: 'Perkaratan (perubahan kimia)' },
     ],
   },
   {
-    category: 'pencampuran',
-    difficulty: 'sulit',
-    question_text: 'Dari tiga eksperimen utama di Lab Pencampuran, manakah yang merupakan reaksi kimia karena menghasilkan zat baru?',
-    explanation: 'Cuka + baking soda adalah reaksi kimia karena menghasilkan zat baru berupa gas CO₂, air, dan garam natrium asetat. Garam + air dan air + minyak hanya perubahan fisika.',
+    category: 'fisika_kimia',
+    difficulty: 'sedang',
+    question_text: 'Saat lilin dinyalakan, batang lilin meleleh menjadi cair lalu membeku kembali ketika api dimatikan. Pelelehan lilin ini termasuk...',
+    explanation: 'Lilin yang meleleh hanya berubah wujud dari padat menjadi cair dan dapat membeku kembali tanpa membentuk zat baru, sehingga pelelehan lilin termasuk perubahan fisika.',
     correct_option_key: 'B',
     options: [
-      { key: 'A', text: 'Garam + Air' },
-      { key: 'B', text: 'Cuka + Baking Soda' },
-      { key: 'C', text: 'Air + Minyak' },
-      { key: 'D', text: 'Ketiganya merupakan reaksi kimia' },
+      { key: 'A', text: 'Perubahan kimia karena menghasilkan zat baru' },
+      { key: 'B', text: 'Perubahan fisika karena hanya berubah wujud dan membeku lagi' },
+      { key: 'C', text: 'Fermentasi akibat bantuan mikroorganisme' },
+      { key: 'D', text: 'Perkaratan karena terkena air hujan' },
     ],
   },
   {
-    category: 'pencampuran',
+    category: 'fisika_kimia',
     difficulty: 'mudah',
-    question_text: 'Apa yang terjadi ketika cuka dicampurkan dengan air putih biasa?',
-    explanation: 'Cuka dan air sama-sama polar sehingga bercampur sempurna (homogen). Proses ini disebut pengenceran dan membuat tingkat keasaman cuka menjadi lebih rendah.',
-    correct_option_key: 'A',
-    options: [
-      { key: 'A', text: 'Bercampur sempurna dan keasaman cuka menjadi lebih encer' },
-      { key: 'B', text: 'Terbentuk dua lapisan terpisah seperti minyak dan air' },
-      { key: 'C', text: 'Terbentuk banyak busa gas karbon dioksida' },
-      { key: 'D', text: 'Cuka berubah menjadi bubuk putih' },
-    ],
-  },
-  {
-    category: 'pencampuran',
-    difficulty: 'sedang',
-    question_text: 'Mengapa garam dapur tetap bisa larut saat dimasukkan ke dalam cuka dapur, tetapi tidak menghasilkan busa?',
-    explanation: 'Cuka dapur mengandung sekitar 95% air sehingga dapat melarutkan garam. Tidak ada busa karena garam dapur (NaCl) bersifat netral, tidak bereaksi dengan asam seperti baking soda.',
-    correct_option_key: 'C',
-    options: [
-      { key: 'A', text: 'Karena garam bersifat basa kuat' },
-      { key: 'B', text: 'Karena cuka hanya berisi minyak murni' },
-      { key: 'C', text: 'Karena cuka mengandung banyak air dan garam bersifat netral' },
-      { key: 'D', text: 'Karena garam langsung menguap saat terkena cuka' },
-    ],
-  },
-  {
-    category: 'pencampuran',
-    difficulty: 'sedang',
-    question_text: 'Campuran cuka dan minyak goreng sering dipakai sebagai saus salad (vinaigrette). Setelah didiamkan, campuran ini akan...',
-    explanation: 'Cuka berbasis air (polar) sedangkan minyak bersifat nonpolar, sehingga setelah didiamkan minyak kembali memisah dan mengapung di lapisan atas cuka.',
+    question_text: 'Manakah perbandingan yang TEPAT mengenai pengolahan kayu di bawah ini?',
+    explanation: 'Kayu dipotong dan dirakit jadi kursi hanya mengubah bentuk dan ukuran (perubahan fisika). Sedangkan kayu dibakar menghasilkan zat baru berupa arang, abu, dan asap (perubahan kimia).',
     correct_option_key: 'D',
     options: [
-      { key: 'A', text: 'Membeku menjadi padatan putih' },
-      { key: 'B', text: 'Menghasilkan gas berbau manis' },
-      { key: 'C', text: 'Menyatu permanen menjadi larutan jernih' },
-      { key: 'D', text: 'Memisah menjadi dua lapisan dengan minyak di atas cuka' },
+      { key: 'A', text: 'Kayu jadi kursi = kimia, kayu dibakar = fisika' },
+      { key: 'B', text: 'Keduanya merupakan perubahan fisika' },
+      { key: 'C', text: 'Keduanya merupakan perubahan kimia' },
+      { key: 'D', text: 'Kayu jadi kursi = fisika, kayu dibakar = kimia' },
     ],
   },
   {
-    category: 'pencampuran',
-    difficulty: 'sedang',
-    question_text: 'Ketika baking soda dilarutkan dalam air murni, sifat larutan yang terbentuk adalah...',
-    explanation: 'Baking soda (natrium bikarbonat, NaHCO₃) larut dalam air membentuk larutan basa lemah (pH ≈ 8,4) yang terasa agak licin dan agak keruh jika berlebih.',
-    correct_option_key: 'B',
-    options: [
-      { key: 'A', text: 'Asam kuat dengan pH di bawah 2' },
-      { key: 'B', text: 'Basa lemah dengan pH sekitar 8,4' },
-      { key: 'C', text: 'Campuran gas berwarna kuning' },
-      { key: 'D', text: 'Endapan minyak di permukaan air' },
-    ],
-  },
-  {
-    category: 'pencampuran',
+    category: 'fisika_kimia',
     difficulty: 'mudah',
-    question_text: 'Mengapa bubuk baking soda dan kristal garam dapur yang dicampur kering tidak bereaksi kimia?',
-    explanation: 'Pada keadaan padat kering tanpa pelarut (air) atau zat asam (cuka), partikel-partikel zat tidak bergerak bebas sehingga tidak terjadi reaksi kimia — hanya campuran fisik zat padat.',
+    question_text: 'Beras yang ditumbuk menjadi tepung dan gula yang dilarutkan dalam air keduanya merupakan perubahan fisika karena...',
+    explanation: 'Menumbuk beras hanya memperkecil ukuran butiran, dan melarutkan gula hanya menyebarkan partikelnya di air. Sifat asli zat tetap sama dan tidak terbentuk zat baru.',
     correct_option_key: 'A',
     options: [
-      { key: 'A', text: 'Karena keduanya berbentuk zat padat kering tanpa pelarut atau asam' },
-      { key: 'B', text: 'Karena garam dapat menyerap seluruh panas' },
-      { key: 'C', text: 'Karena kedua bahan tersebut sebenarnya sama persis' },
-      { key: 'D', text: 'Karena suhunya harus di bawah 0°C agar bereaksi' },
+      { key: 'A', text: 'Tidak terbentuk zat baru dan sifat asli zat tetap sama' },
+      { key: 'B', text: 'Terjadi reaksi oksidasi dengan oksigen di udara' },
+      { key: 'C', text: 'Mengubah rasa dan bau secara permanen oleh bakteri' },
+      { key: 'D', text: 'Menghasilkan api, cahaya, dan asap tebal' },
     ],
   },
   {
-    category: 'pencampuran',
-    difficulty: 'sulit',
-    question_text: 'Apa yang terjadi saat kristal garam dapur atau baking soda dimasukkan ke dalam minyak goreng?',
-    explanation: 'Minyak goreng bersifat nonpolar sehingga tidak mampu melarutkan zat ionik/polar seperti garam dapur maupun baking soda. Akibatnya, butiran padat tersebut tetap utuh dan mengendap di dasar gelas.',
+    category: 'fisika_kimia',
+    difficulty: 'sedang',
+    question_text: 'Beras mentah yang dimasak menggunakan rice cooker berubah menjadi nasi pulen yang harum dan tidak bisa kembali menjadi beras mentah. Peristiwa ini adalah...',
+    explanation: 'Saat dimasak dengan air dan panas di rice cooker, pati dalam beras mengalami perubahan struktur kimia (gelatinisasi) sehingga sifat tekstur, aroma, dan rasanya berubah permanen — termasuk perubahan kimia.',
     correct_option_key: 'C',
     options: [
-      { key: 'A', text: 'Langsung larut sempurna tanpa sisa' },
-      { key: 'B', text: 'Bereaksi cepat menghasilkan gas oksigen' },
-      { key: 'C', text: 'Tidak larut dan mengendap di dasar gelas' },
-      { key: 'D', text: 'Berubah menjadi air murni' },
+      { key: 'A', text: 'Perubahan fisika karena air hanya menguap' },
+      { key: 'B', text: 'Perubahan fisika karena warna beras tetap putih' },
+      { key: 'C', text: 'Perubahan kimia karena terbentuk zat baru yang tidak dapat balik' },
+      { key: 'D', text: 'Pengkristalan karena didinginkan oleh rice cooker' },
+    ],
+  },
+  {
+    category: 'fisika_kimia',
+    difficulty: 'sedang',
+    question_text: 'Dua zat utama yang menyebabkan paku besi berkarat saat dibiarkan di ruang terbuka adalah...',
+    explanation: 'Perkaratan besi adalah reaksi kimia antara besi (Fe) dengan oksigen (O₂) dan air (H₂O) yang membentuk zat baru berupa karat (besi oksida) berwarna cokelat rapuh.',
+    correct_option_key: 'B',
+    options: [
+      { key: 'A', text: 'Nitrogen dan cahaya lampu' },
+      { key: 'B', text: 'Oksigen (O₂) dan air (H₂O)' },
+      { key: 'C', text: 'Garam dapur dan minyak goreng' },
+      { key: 'D', text: 'Kapur barus dan es batu' },
+    ],
+  },
+  {
+    category: 'fisika_kimia',
+    difficulty: 'mudah',
+    question_text: 'Singkong menjadi tape, kedelai menjadi tempe, dan susu menjadi yogurt/keju adalah contoh perubahan kimia melalui proses...',
+    explanation: 'Fermentasi adalah perubahan kimia yang dibantu mikroorganisme baik (ragi, jamur Rhizopus, bakteri asam laktat) yang mengubah zat asal menjadi zat baru dengan rasa, bau, dan tekstur berbeda.',
+    correct_option_key: 'D',
+    options: [
+      { key: 'A', text: 'Penguapan' },
+      { key: 'B', text: 'Penyubliman' },
+      { key: 'C', text: 'Pelarutan' },
+      { key: 'D', text: 'Fermentasi' },
+    ],
+  },
+  {
+    category: 'fisika_kimia',
+    difficulty: 'sedang',
+    question_text: 'Mengapa irisan buah apel berubah warna menjadi kecokelatan beberapa saat setelah dikupas?',
+    explanation: 'Bagian dalam apel yang dikupas bereaksi dengan oksigen (O₂) di udara dengan bantuan enzim alami apel (reaksi oksidasi), sehingga menghasilkan zat baru berwarna cokelat.',
+    correct_option_key: 'A',
+    options: [
+      { key: 'A', text: 'Karena bereaksi secara kimia dengan oksigen (O₂) di udara' },
+      { key: 'B', text: 'Karena air di dalam apel langsung membeku' },
+      { key: 'C', text: 'Karena apel mengalami penyubliman seperti kapur barus' },
+      { key: 'D', text: 'Karena gula di dalam apel larut sempurna' },
+    ],
+  },
+  {
+    category: 'fisika_kimia',
+    difficulty: 'sulit',
+    question_text: 'Pasangan peristiwa sehari-hari di bawah ini yang keduanya merupakan PERUBAHAN KIMIA adalah...',
+    explanation: 'Buah/makanan membusuk (nasi basi) dan kertas dibakar jadi abu keduanya menghasilkan zat baru dengan sifat berbeda dan tidak bisa kembali semula. Air menguap, es mencair, dan kopi digiling adalah perubahan fisika.',
+    correct_option_key: 'C',
+    options: [
+      { key: 'A', text: 'Air menguap dan es batu mencair' },
+      { key: 'B', text: 'Biji kopi digiling dan kapur barus menyublim' },
+      { key: 'C', text: 'Nasi basi membusuk dan kertas dibakar jadi abu' },
+      { key: 'D', text: 'Gula dilarutkan dalam air dan kayu dirakit jadi meja' },
     ],
   },
 ];
@@ -269,14 +269,18 @@ const SEED_QUESTIONS = [
 function seedDatabase({ force = false } = {}) {
   const db = getDb();
   const countRow = db.prepare('SELECT COUNT(*) as total FROM quiz_questions').get();
+  const oldRow = db
+    .prepare("SELECT COUNT(*) as total FROM quiz_questions WHERE category = 'pencampuran'")
+    .get();
 
-  if (countRow.total > 0 && !force) {
+  const shouldReseed = force || countRow.total === 0 || oldRow.total > 0;
+  if (!shouldReseed) {
     return { seeded: false, total: countRow.total, dbPath: getDbPath() };
   }
 
   db.exec('BEGIN TRANSACTION');
   try {
-    if (force) {
+    if (force || oldRow.total > 0) {
       db.exec('DELETE FROM quiz_options');
       db.exec('DELETE FROM quiz_questions');
     }

@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import { ArrowRight, Beaker, FlaskConical, Trophy, Clock, History, Trash2 } from 'lucide-react';
 import ChemiMascot from '../components/ChemiMascot';
 import { api } from '../services/api';
+import { FEATURES } from '../config/features';
 
 export default function LabSelectionPage({ onNavigate, onToast }) {
   const [recentExperiments, setRecentExperiments] = useState([]);
@@ -93,38 +94,61 @@ export default function LabSelectionPage({ onNavigate, onToast }) {
       <div className="chemi-bubble-box" style={{ marginBottom: 24 }}>
         <ChemiMascot mood="happy" size={86} />
         <div className="chemi-speech">
-          <strong>Tips CHEMI:</strong> Cobalah <em>Lab Pencampuran</em> dan <em>Detektor Asam &amp; Basa</em> terlebih dahulu,
+          <strong>Tips CHEMI:</strong> Cobalah <em>Perubahan Fisika &amp; Kimia</em> dan <em>Detektor Asam &amp; Basa</em> terlebih dahulu,
           lalu uji pemahamanmu di <em>Tantangan Kimia</em>!
         </div>
       </div>
 
-      {/* 3 KARTU UTAMA */}
+      {/* KARTU UTAMA */}
       <div className="feature-grid" style={{ marginBottom: 32 }}>
         <article className="feature-card blue-theme">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
             <div className="icon-circle" style={{ background: '#ffffff' }}>
               <FlaskConical size={30} color="#2f5fa1" />
             </div>
-            <span className="badge badge-blue">10 Kombinasi</span>
+            <span className="badge badge-blue">13 Peristiwa</span>
           </div>
-          <h3>Lab Pencampuran</h3>
+          <h3>Perubahan Fisika &amp; Kimia</h3>
           <p style={{ color: 'var(--text-muted)', flex: 1 }}>
-            Gabungkan bebas 2 bahan kimia di gelas kimia, seret botol untuk menuang, tahan untuk mencampur,
-            lalu pelajari apakah terjadi reaksi kimia atau perubahan fisika!
+            Ikut langsung bereksperimen — <strong>kupas apel, nyalakan lilin, masak nasi, gergaji kayu</strong>,
+            lalu tebak klasifikasinya dan mainkan <strong>Tantangan Klasifikasi Cepat</strong>!
           </p>
           <ul style={{ margin: '0 0 8px', paddingLeft: 18, color: 'var(--text-muted)', fontSize: '0.88rem' }}>
-            <li>Cuka + Baking Soda (Gas CO₂)</li>
-            <li>Garam + Air &amp; Air + Minyak</li>
-            <li>+ 7 kombinasi eksplorasi bebas!</li>
+            <li>7 Fisika: es, uap, larut, tumbuk, kayu, kapur barus, lilin</li>
+            <li>6 Kimia: bakar, fermentasi, karat, busuk, apel, nasi</li>
+            <li>Dilengkapi ciri-ciri &amp; penjelasan ilmiah</li>
           </ul>
           <button
             type="button"
             className="btn btn-primary"
-            onClick={() => onNavigate('mixing-lab')}
+            onClick={() => onNavigate('changes-lab')}
           >
-            Masuk Lab Pencampuran <ArrowRight size={18} />
+            Mulai Perubahan Zat <ArrowRight size={18} />
           </button>
         </article>
+
+        {FEATURES.SHOW_MIXING_LAB && (
+          <article className="feature-card cream-theme">
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
+              <div className="icon-circle" style={{ background: '#ffffff' }}>
+                <FlaskConical size={30} color="#8e5f08" />
+              </div>
+              <span className="badge badge-cream">10 Kombinasi</span>
+            </div>
+            <h3>Lab Pencampuran</h3>
+            <p style={{ color: 'var(--text-muted)', flex: 1 }}>
+              Gabungkan bebas 2 bahan kimia di gelas kimia, seret botol untuk menuang, tahan untuk mencampur,
+              lalu pelajari apakah terjadi reaksi kimia atau perubahan fisika!
+            </p>
+            <button
+              type="button"
+              className="btn btn-cream"
+              onClick={() => onNavigate('mixing-lab')}
+            >
+              Masuk Lab Pencampuran <ArrowRight size={18} />
+            </button>
+          </article>
+        )}
 
         <article className="feature-card lavender-theme">
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
@@ -161,7 +185,7 @@ export default function LabSelectionPage({ onNavigate, onToast }) {
           </div>
           <h3>Tantangan Kimia</h3>
           <p style={{ color: 'var(--text-muted)', flex: 1 }}>
-            Kuis interaktif pilihan ganda seputar pencampuran zat dan uji kertas lakmus.
+            Kuis interaktif pilihan ganda seputar <strong>perubahan fisika &amp; kimia</strong> serta <strong>uji kertas lakmus</strong>.
             Lihat penjelasan di setiap jawaban dan kumpulkan nilai terbaikmu!
           </p>
           <ul style={{ margin: '0 0 8px', paddingLeft: 18, color: 'var(--text-muted)', fontSize: '0.88rem' }}>
@@ -196,7 +220,12 @@ export default function LabSelectionPage({ onNavigate, onToast }) {
                     style={{
                       padding: '10px 12px',
                       borderRadius: 'var(--radius-sm)',
-                      background: item.labType === 'litmus' ? 'var(--lavender-light)' : 'var(--baby-blue-light)',
+                      background:
+                        item.labType === 'litmus'
+                          ? 'var(--lavender-light)'
+                          : item.labType === 'changes'
+                            ? 'var(--butter-cream-light)'
+                            : 'var(--baby-blue-light)',
                     }}
                   >
                     <div style={{ fontWeight: 800, fontSize: '0.9rem' }}>{item.title}</div>

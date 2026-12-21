@@ -5,11 +5,21 @@ import Toast from './components/Toast';
 import LandingPage from './pages/LandingPage';
 import LabSelectionPage from './pages/LabSelectionPage';
 import MixingLabPage from './pages/MixingLabPage';
+import ChangesLabPage from './pages/ChangesLabPage';
 import AcidBaseLabPage from './pages/AcidBaseLabPage';
 import QuizPage from './pages/QuizPage';
 import ResultPage from './pages/ResultPage';
+import { FEATURES } from './config/features';
 
-const VALID_PAGES = ['landing', 'lab-selection', 'mixing-lab', 'acid-base-lab', 'quiz', 'result'];
+const VALID_PAGES = [
+  'landing',
+  'lab-selection',
+  'changes-lab',
+  ...(FEATURES.SHOW_MIXING_LAB ? ['mixing-lab'] : []),
+  'acid-base-lab',
+  'quiz',
+  'result',
+];
 
 function getPageFromHash() {
   const raw = window.location.hash.replace('#', '').trim();
@@ -53,13 +63,23 @@ export default function App() {
     switch (currentPage) {
       case 'lab-selection':
         return <LabSelectionPage onNavigate={navigate} onToast={showToast} />;
-      case 'mixing-lab':
+      case 'changes-lab':
         return (
+          <ChangesLabPage
+            onNavigate={navigate}
+            onShowResult={handleShowResult}
+            onToast={showToast}
+          />
+        );
+      case 'mixing-lab':
+        return FEATURES.SHOW_MIXING_LAB ? (
           <MixingLabPage
             onNavigate={navigate}
             onShowResult={handleShowResult}
             onToast={showToast}
           />
+        ) : (
+          <LabSelectionPage onNavigate={navigate} onToast={showToast} />
         );
       case 'acid-base-lab':
         return (

@@ -11,13 +11,16 @@ CHEMIX adalah platform pembelajaran kimia interaktif berbasis web untuk siswa SM
    Logo CHEMIX, navbar responsif, hero section bersama maskot CHEMI, tombol **Mulai Eksperimen**, pratinjau 3 fitur utama, bagian **Cara Kerja**, dan footer.
 2. **Pilihan Laboratorium**  
    Tiga kartu zona belajar (**Lab Pencampuran**, **Detektor Asam & Basa**, dan **Tantangan Kimia**) beserta riwayat eksperimen dan skor kuis terbaru dari SQLite.
-3. **Lab Pencampuran**  
-   Rak botol interaktif dengan warna & ikon botol SVG berbeda untuk setiap bahan, *drag-and-drop Pointer Events* dengan efek botol melayang miring saat dituang, animasi gelas kimia, kontrol **Tahan untuk Mencampur (Hold to Mix)**, dan **Goyang Gelas (Shake to Mix)** (*DeviceMotion API* + fallback).  
-   **Semua 10 kombinasi pasangan bahan** berfungsi penuh dan memiliki penjelasan ilmiah (3 resep utama: **Cuka + Baking Soda**, **Garam + Air**, **Air + Minyak**, plus 7 kombinasi eksplorasi bebas: Cuka + Air, Cuka + Garam, Cuka + Minyak, Baking Soda + Air, Baking Soda + Garam, Baking Soda + Minyak, dan Garam + Minyak).
+3. **Perubahan Fisika & Kimia (13 Eksperimen Interaktif)**  
+   Eksperimen langsung di layar (*gosok alat pengupas apel, tarik korek api ke lilin/kayu, gergaji balok kayu, aduk sendok, ketuk lesung/toples/paku, tekan tombol COOK rice cooker*) dengan **Mode Tantangan Klasifikasi Cepat**:
+   - **Perubahan Fisika (7):** Es mencair / air membeku, air menguap, gula/garam dilarutkan, beras ditumbuk / biji kopi digiling, kayu dipotong & dirakit jadi kursi/meja, kapur barus menyublim, **lilin dibakar (lilin meleleh)**.
+   - **Perubahan Kimia (6):** Kayu/kertas dibakar jadi arang/abu, fermentasi makanan (tape, tempe, yogurt/keju), besi berkarat, makanan/buah membusuk & nasi basi, apel berubah kecokelatan setelah dikupas, **beras dimasak rice cooker jadi nasi**.
+   
+   *(Catatan: Fitur **Lab Pencampuran** tidak dihapus — hanya disembunyikan lewat flag `SHOW_MIXING_LAB: false` di `client/src/config/features.js` agar bisa diaktifkan kembali kapan saja tanpa membuat ulang.)*
 4. **Detektor Asam & Basa (Uji Kertas Lakmus Merah & Biru)**  
    Siswa dapat **menarik dan mencelupkan langsung** kertas lakmus merah dan biru ke dalam gelas kimia berisi 9 larutan sehari-hari (*Pointer Events* untuk mouse maupun sentuh), lengkap dengan riak permukaan, perubahan warna pada bagian yang tercelup, tabel sebelum–sesudah, penjelasan ilmiah, dan pelacak progres.
 5. **Tantangan Kimia (Kuis Interaktif — 20 Soal)**  
-   Satu soal per layar dengan **20 soal** di SQLite (**10 soal Asam & Basa Lakmus** dan **10 soal Pencampuran Zat**), pilihan kategori, bilah progres, umpan balik langsung dari backend API, penjelasan ilmiah, dan penghitungan skor akhir di server.
+   Satu soal per layar dengan **20 soal** di SQLite (**10 soal Asam & Basa Lakmus** dan **10 soal Perubahan Fisika & Kimia**), pilihan kategori, bilah progres, umpan balik langsung dari backend API, penjelasan ilmiah, dan penghitungan skor akhir di server.
 6. **Halaman Hasil**  
    Menampilkan laporan hasil eksperimen pencampuran, tabel ringkasan pengujian kertas lakmus, atau skor akhir dan ulasan jawaban kuis lengkap dengan tombol **Ulangi** dan **Kembali ke Laboratorium**.
 
